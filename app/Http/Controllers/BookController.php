@@ -7,7 +7,6 @@ use App\Models\Book;
 
 class BookController extends Controller
 {
-
     // GET /api/books
     public function index()
     {
